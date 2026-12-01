@@ -168,3 +168,18 @@ footer a{color:var(--ink)}
 }
 @media (max-width:420px){.logo span{font-size:15px}.logo small{display:none}.btn--sm{padding:0 14px}.hero__cta .btn{width:100%}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* photos */
+.hero__side{display:grid;gap:18px;justify-items:center}
+.portrait{margin:0;width:100%;max-width:420px;border-radius:var(--r);overflow:hidden;border:2px solid var(--ink);background:var(--paper2);box-shadow:8px 8px 0 var(--red-l)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:478/640;object-fit:cover}
+.hero__side .table{width:100%;max-width:300px}
+.about__grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,72px);align-items:center}
+.about__ph{margin:0;border-radius:var(--r);overflow:hidden;border:2px solid var(--ink)}
+.about__ph img{display:block;width:100%;height:auto;aspect-ratio:800/860;object-fit:cover}
+.about h2{margin:14px 0 18px}
+.about p{color:var(--mute);max-width:34em;margin:0 0 14px}
+.about .btn{margin-top:12px}
+.contact__ph{margin:24px 0 0;max-width:240px;border-radius:var(--r);overflow:hidden;border:2px solid var(--ink)}
+.contact__ph img{display:block;width:100%;height:auto;aspect-ratio:520/692;object-fit:cover}
+@media (max-width:900px){.about__grid{grid-template-columns:1fr}.about__ph{max-width:420px}}
