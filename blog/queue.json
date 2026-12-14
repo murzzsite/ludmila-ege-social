@@ -1,0 +1,32 @@
+{
+  "site": "https://murzzsite.github.io/ludmila-ege-social",
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "kak-vybrat-repetitora-po-obschestvoznaniyu",
+      "path": "articles/kak-vybrat-repetitora-po-obschestvoznaniyu.md",
+      "title": "Как выбрать репетитора по обществознанию для подготовки к ЕГЭ",
+      "description": "Что спросить у репетитора по обществознанию, на что смотреть на пробном занятии и какие признаки говорят, что подготовка к ЕГЭ идёт по системе.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ludmila-ege-social/blog/preview/6547fb1a341f/kak-vybrat-repetitora-po-obschestvoznaniyu/"
+    },
+    {
+      "slug": "mini-gruppa-ili-individualno-ege",
+      "path": "articles/mini-gruppa-ili-individualno-ege.md",
+      "title": "Подготовка к ЕГЭ по обществознанию: мини-группа или один на один",
+      "description": "Сравниваем подготовку по обществознанию в группе до пяти человек и индивидуально: что даёт каждый формат, кому какой подойдёт и как это проверить.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ludmila-ege-social/blog/preview/1a4d5455305a/mini-gruppa-ili-individualno-ege/"
+    },
+    {
+      "slug": "zadaniya-vtoroy-chasti-ege-obschestvoznanie",
+      "path": "articles/zadaniya-vtoroy-chasti-ege-obschestvoznanie.md",
+      "title": "Задания второй части ЕГЭ по обществознанию: как собирать ответ",
+      "description": "Как разбирать задание второй части по обществознанию: прочитать требования, собрать ответ из теории, примера и аргумента и проверить себя по критериям.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/ludmila-ege-social/blog/preview/cf825667fdc6/zadaniya-vtoroy-chasti-ege-obschestvoznanie/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}

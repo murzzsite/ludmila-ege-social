@@ -1,0 +1,38 @@
+{
+  "siteName": "ЕГЭ по обществознанию",
+  "siteUrl": "https://murzzsite.github.io/ludmila-ege-social",
+  "lang": "ru",
+  "repo": "murzzsite/ludmila-ege-social",
+  "ref": "HD3SLN6F5L",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о подготовке к ЕГЭ по обществознанию",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Репетитор по обществознанию",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Хотите попробовать разбор на занятии?",
+  "ctaText": "Пробное занятие и учебный материал бесплатно. Оставьте контакт, и с вами согласуют время.",
+  "ctaButton": "Записаться на пробное занятие",
+  "ctaUrl": "/#form",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "53b0a847166e626adab5eb0ec3c62168",
+  "previewSecret": "7a98c61f526d30f3",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--mk-muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
