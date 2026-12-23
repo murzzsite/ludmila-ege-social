@@ -1,13 +1,8 @@
 {
   "site": "https://murzzsite.github.io/ludmila-ege-social",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "mini-gruppa-ili-individualno-ege",
-      "title": "Подготовка к ЕГЭ по обществознанию: мини-группа или один на один",
-      "date": "2026-12-23"
-    },
     {
       "slug": "zadaniya-vtoroy-chasti-ege-obschestvoznanie",
       "title": "Задания второй части ЕГЭ по обществознанию: как собирать ответ",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "mini-gruppa-ili-individualno-ege",
+      "title": "Подготовка к ЕГЭ по обществознанию: мини-группа или один на один",
+      "url": "https://murzzsite.github.io/ludmila-ege-social/blog/mini-gruppa-ili-individualno-ege/",
+      "date": "2026-12-23"
+    },
     {
       "slug": "kak-vybrat-repetitora-po-obschestvoznaniyu",
       "title": "Как выбрать репетитора по обществознанию для подготовки к ЕГЭ",
