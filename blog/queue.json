@@ -1,15 +1,15 @@
 {
   "site": "https://gorovenko-ege.ru",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "zadaniya-vtoroy-chasti-ege-obschestvoznanie",
       "title": "Задания второй части ЕГЭ по обществознанию: как собирать ответ",
+      "url": "https://gorovenko-ege.ru/blog/zadaniya-vtoroy-chasti-ege-obschestvoznanie/",
       "date": "2026-12-30"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "mini-gruppa-ili-individualno-ege",
       "title": "Подготовка к ЕГЭ по обществознанию: мини-группа или один на один",
