@@ -160,6 +160,27 @@ const TG_LINK = 'https://t.me/Lydmilagoro';
   const form = $('#leadForm');
   form && form.addEventListener('submit', async e => {
     e.preventDefault();
+    {
+      const fields = e.currentTarget.elements;
+      if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
+      const feedback = document.getElementById('msg');
+      const contactField = fields.contact;
+      const value = contactField.value.trim();
+      const digits = value.replace(/\D/g, '');
+      const phone = /^\+?[\d\s().–—-]+$/.test(value) && digits.length >= 8 && digits.length <= 15
+        && (!/^\+7/.test(value) || digits.length === 11);
+      const handle = /[\p{L}]/u.test(value) && value.length >= 3 && !/^(?:https?:\/\/)?t\.me\/?$/i.test(value);
+      if (!fields.name.value.trim()) {
+        feedback.textContent = 'Укажите, как к вам обращаться.';
+        fields.name.focus();
+        return;
+      }
+      if (!phone && !handle) {
+        feedback.textContent = 'Укажите полный номер телефона или ник в Telegram.';
+        contactField.focus();
+        return;
+      }
+    }
     const btn = form.querySelector('button[type="submit"]'), orig = btn.textContent, msg = $('#msg');
     const payload = {}; new FormData(form).forEach((v, k) => { payload[k] = v; });
     if (payload._gotcha) return;
@@ -179,9 +200,10 @@ const TG_LINK = 'https://t.me/Lydmilagoro';
       msg.textContent = 'Заявка отправлена. Скоро свяжемся.'; form.reset();
     } catch (err) {
       console.error(err);
-      msg.textContent = 'Заявка не ушла автоматически. Отправьте её одним касанием в Telegram: ';
-      const a = document.createElement('a'); a.href = tgLink; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'отправить в Telegram';
-      msg.append(a, '. Текст уже готов, останется нажать «Отправить».');
+      msg.textContent = 'Не удалось подтвердить отправку. В Telegram откроется готовый текст. Проверьте его и нажмите «Отправить».';
+      const a = document.createElement('a'); a.href = tgLink; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Открыть текст в Telegram';
+      a.style.cssText = 'display:flex;align-items:center;width:fit-content;max-width:100%;min-height:44px;text-decoration:underline;text-underline-offset:3px';
+      msg.append(a);
     } finally {
       clearTimeout(timer); btn.disabled = false; btn.textContent = orig;
     }
