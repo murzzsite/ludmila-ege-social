@@ -28,6 +28,36 @@
 <script src="script.js?v=d6ede565c3" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://gorovenko-ege.ru/#website","url":"https://gorovenko-ege.ru/","name":"Обществознание ЕГЭ","inLanguage":"ru-RU"},{"@type":"Person","@id":"https://gorovenko-ege.ru/#tutor","name":"Людмила","jobTitle":"Репетитор по обществознанию","image":"https://gorovenko-ege.ru/img/about.webp","url":"https://gorovenko-ege.ru/","sameAs":["https://t.me/Lydmilagoro"]},{"@type":"Service","@id":"https://gorovenko-ege.ru/#service","serviceType":"Подготовка к ЕГЭ по обществознанию","name":"Подготовка к ЕГЭ по обществознанию онлайн в мини-группе","provider":{"@id":"https://gorovenko-ege.ru/#tutor"},"areaServed":"RU","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://gorovenko-ege.ru/","name":"Онлайн, Zoom"},"offers":[{"@type":"Offer","name":"Занятие в мини-группе, 60 минут","price":"1500","priceCurrency":"RUB"},{"@type":"Offer","name":"Абонемент на месяц, 8 занятий","price":"12000","priceCurrency":"RUB"}]},{"@type":"FAQPage","@id":"https://gorovenko-ege.ru/#faq","mainEntity":[{"@type":"Question","name":"Боюсь, что не смогу научиться","acceptedAnswer":{"@type":"Answer","text":"Начните с бесплатного пробного занятия: увидите, как идёт разбор, и решите, подходит ли вам формат. Задания второй части вы научитесь решать уже после второго урока."}},{"@type":"Question","name":"Боюсь, что не хватит времени","acceptedAnswer":{"@type":"Answer","text":"Занятие длится 60 минут, в месяц их восемь. Регулярная практика и разбор по критериям экономят время: вы не повторяете всё подряд, а работаете над тем, что приносит баллы."}},{"@type":"Question","name":"Хочу заниматься только индивидуально","acceptedAnswer":{"@type":"Answer","text":"В группе до пяти человек у каждого есть место для вопросов, а ещё соревновательность, взаимное обучение и разбор типичных ошибок. Подробнее в разделе выше. Попробуйте бесплатное занятие и сравните."}},{"@type":"Question","name":"Не смогу заниматься вместе с другими","acceptedAnswer":{"@type":"Answer","text":"Это не класс на тридцать человек, а мини-группа до пяти. Можно спрашивать, обсуждать и тренировать аргументацию в спокойной рабочей атмосфере."}},{"@type":"Question","name":"Хочу только офлайн","acceptedAnswer":{"@type":"Answer","text":"Онлайн не нужно тратить время на дорогу, занятия проходят на платформе Zoom, и подключиться можно из любого населённого пункта с любого устройства."}}]}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Блог" href="feed.xml">
+<style>
+#primer{--accent:#1c2b4b;--tint:#dde5f3;--mark:#c03228;--face:var(--ff-d);scroll-margin-top:94px;padding:clamp(36px,6vw,84px) 0;color:var(--ink);border-block:1px solid var(--line);background:#fffdf8}
+#primer [hidden]{display:none!important}
+#primer .tq-grid{display:grid;grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);gap:clamp(32px,6vw,92px);align-items:start}
+#primer .tq-tag{display:flex;align-items:center;gap:12px;color:var(--accent);font-weight:650;font-size:15px;line-height:1.35}
+#primer .tq-tag:before{content:'';flex:0 0 29px;height:3px;background:var(--mark);transform:rotate(-5deg)}
+#primer h2{margin:18px 0 16px;font-family:var(--face);line-height:1.07;font-size:clamp(29px,3.8vw,48px);text-wrap:balance;letter-spacing:-.034em}
+#primer p{font-size:clamp(16px,1.3vw,18px);line-height:1.5;margin:0;max-width:49ch}
+#primer .tq-work{border-top:3px solid var(--accent);padding:20px 0 0;min-width:0}
+#primer .tq-pos{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-weight:650;font-size:14px;color:var(--accent)}
+#primer .tq-track{width:84px;display:flex;gap:4px}
+#primer .tq-track i{height:5px;width:18px;background:var(--line);border-radius:1px}
+#primer .tq-track i.on{background:var(--mark)}
+#primer h3{margin:15px 0 19px;font:700 clamp(19px,1.8vw,24px)/1.32 var(--face);letter-spacing:-.016em;text-wrap:pretty;scroll-margin-top:130px}
+#primer .tq-opts{display:grid;gap:9px;grid-template-columns:minmax(0,1fr)}
+#primer button{font:inherit;font-weight:500;line-height:1.37;font-size:16px;border:1px solid var(--line);box-sizing:border-box;cursor:pointer;border-radius:12px;min-height:50px;padding:12px 15px;color:inherit;background:#fff;display:flex;align-items:baseline;gap:11px;text-align:left;overflow-wrap:anywhere;transition:background .16s}
+#primer button b{font:700 14px/1.3 var(--face);color:var(--accent)}
+#primer button:not(:disabled):hover,#primer button.tq-right{background:var(--tint);border-color:var(--accent)}
+#primer button:disabled{opacity:1;color:inherit;cursor:default;-webkit-text-fill-color:currentColor}
+#primer button.tq-error{border-style:dashed;border-color:#913629;background:#fff3ec}
+#primer :is(a,button):focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#primer .tq-feedback{margin-top:18px;border-left:3px solid var(--mark);padding-left:16px;scroll-margin-top:132px}
+#primer .tq-feedback:focus,#primer h3:focus{outline:none}
+#primer .tq-feedback strong{display:block;color:var(--accent);margin-bottom:5px;line-height:1.35}
+#primer button.tq-next{margin-top:20px;background:var(--accent);border-color:var(--accent);color:white;padding:13px 22px;align-items:center;justify-content:center;text-align:center;font-weight:650}
+#primer button.tq-next:hover{background:var(--ink);color:#fff}
+#primer .tq-link{display:inline-block;margin-top:18px;font-size:16px;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;font-weight:650;line-height:1.5}
+@media(max-width:820px){#primer .tq-grid{grid-template-columns:1fr;gap:25px}#primer .tq-work{padding-top:15px}}
+@media(max-width:500px){#primer .tq-opts{grid-template-columns:1fr}#primer button{padding:10px 12px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
@@ -188,6 +218,129 @@
     </ul>
   </div>
 </section>
+
+<section id="primer" hidden aria-labelledby="primer-title">
+  <div class="wrap tq-grid">
+    <div>
+      <span class="tq-tag">Практикум по обществознанию</span>
+      <h2 id="primer-title">Где в ответе появился пример?</h2>
+      <p>В школе открыли дискуссионный клуб. На одной истории разберём четыре задания. Выберите формулировку, которая точнее всего отвечает на вопрос.</p>
+    </div>
+    <div class="tq-work">
+      <div class="tq-pos"><span class="tq-track" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="tq-step"></span></div>
+      <h3 id="primer-question" tabindex="-1"></h3>
+      <div class="tq-opts" role="group" aria-labelledby="primer-question"></div>
+      <div class="tq-feedback" tabindex="-1" hidden><strong></strong><p></p></div>
+      <button class="tq-next" type="button" hidden></button>
+      <a class="tq-link" href="#form">Записаться на пробное занятие</a>
+    </div>
+  </div>
+</section>
+<script data-practice="primer">
+(() => {
+  const box = document.getElementById('primer');
+  const tasks = [
+  [
+    "Социализация",
+    "Какой пример показывает, что участник клуба усвоил норму общения?",
+    [
+      "В клубе есть правило не перебивать собеседника.",
+      "После нескольких встреч Миша стал выслушивать оппонента до конца и только потом возражать.",
+      "На первое заседание пришли двенадцать учеников."
+    ],
+    1,
+    "Видно, чему научился Миша и как изменилось его поведение. Перечень правил показывает требования клуба, а число участников говорит лишь о посещаемости."
+  ],
+  [
+    "Социальный контроль",
+    "Какой эпизод показывает неформальную положительную санкцию?",
+    [
+      "Директор наградил Машу почётной грамотой школы.",
+      "Одноклассники осудили Машу за опоздание.",
+      "После выступления одноклассники похвалили Машу за ясные аргументы."
+    ],
+    2,
+    "Похвала одноклассников выражает одобрение и не требует официального решения. Грамота тоже поощряет, но это формальная санкция. Осуждение относится к отрицательным санкциям."
+  ],
+  [
+    "Социальная роль",
+    "Какой вариант показывает выполнение роли ведущего дискуссии?",
+    [
+      "Коля дал обеим командам равное время и вернул разговор к теме, когда участники отвлеклись.",
+      "Коля стал ведущим клуба в сентябре.",
+      "Коля мечтает поступить на факультет журналистики."
+    ],
+    0,
+    "Выступая ведущим, Коля следит за временем и ходом спора. Это конкретные действия, которых от него ждут. Во втором варианте названа только его позиция, в третьем — личный план."
+  ],
+  [
+    "Причинная связь",
+    "Почему открытые обсуждения могут повысить интерес учеников к школьному самоуправлению?",
+    [
+      "На заседаниях обсуждают вопросы самоуправления.",
+      "Ученики видят, как их предложения меняют школьные правила. Поэтому они охотнее выдвигают свои идеи в совет школы.",
+      "Самоуправление в школе очень важно для учеников."
+    ],
+    1,
+    "Показано, как опыт участия меняет дальнейшее поведение. Видимый результат обсуждения даёт ученикам основание снова участвовать. Два других ответа не объясняют, откуда берётся интерес."
+  ]
+];
+  const one = selector => box.querySelector(selector);
+  const title = one('h3'), opts = one('.tq-opts'), feedback = one('.tq-feedback'), next = one('.tq-next');
+  const marks = [...box.querySelectorAll('.tq-track i')];
+  let at = 0, right = 0, answered = false;
+  function show(move) {
+    answered = false;
+    feedback.hidden = next.hidden = true;
+    opts.textContent = '';
+    opts.hidden = false;
+    marks.forEach((m, j) => m.classList.toggle('on', j <= at));
+    const [label, question, answers, key, why] = tasks[at];
+    one('.tq-step').textContent = (at + 1) + ' из ' + tasks.length + ' · ' + label;
+    title.textContent = question;
+    answers.forEach((text, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      const letter = document.createElement('b');
+      letter.textContent = 'АБВ'[i];
+      const body = document.createElement('span');
+      body.textContent = text;
+      button.append(letter, body);
+      button.addEventListener('click', () => {
+        if (answered) return;
+        answered = true;
+        if (i === key) right++;
+        [...opts.children].forEach((el, j) => {
+          el.disabled = true;
+          if (j === key) el.classList.add('tq-right');
+          else if (j === i) el.classList.add('tq-error');
+        });
+        one('.tq-feedback strong').textContent = i === key ? 'Верно! Вариант ' + 'АБВ'[key] : 'Ваш выбор — ' + 'АБВ'[i] + '. Верный ответ — ' + 'АБВ'[key];
+        one('.tq-feedback p').textContent = why;
+        next.textContent = at === tasks.length - 1 ? 'Посмотреть результат' : 'Следующий вопрос →';
+        feedback.hidden = next.hidden = false;
+        feedback.focus();
+      });
+      opts.append(button);
+    });
+    if (move) title.focus();
+  }
+  next.addEventListener('click', () => {
+    if (at === tasks.length) { at = right = 0; show(true); return; }
+    if (!answered) return;
+    if (++at < tasks.length) { show(true); return; }
+    one('.tq-step').textContent = 'Практикум завершён';
+    title.textContent = 'Верных ответов — ' + right + ' из ' + tasks.length;
+    opts.hidden = true;
+    one('.tq-feedback strong').textContent = right === tasks.length ? 'Попробуйте привести свой пример из жизни класса.' : 'При повторе подчеркните, что именно требует условие.';
+    one('.tq-feedback p').textContent = 'На пробном занятии можно обсудить свой пример. Возьмите любое задание, в котором трудно перейти от определения к конкретной ситуации.';
+    next.textContent = 'Пройти ещё раз';
+    title.focus();
+  });
+  show(false);
+  box.hidden = false;
+})();
+</script>
 
 <section class="sec" id="faq">
   <div class="wrap faq">
